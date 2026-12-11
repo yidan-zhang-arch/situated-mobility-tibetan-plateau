@@ -1,0 +1,9 @@
+pair,model_family,scenario,length_m,reference_scenario,change_from_reference_pct,source
+FJM_XSP,ArcGIS,B0,101729.20416634838,,,S_Corridor_Overlap.csv
+FJM_XSP,ArcGIS,RX5,223243.513584,B0,119.4487958629,ArcGIS Shape_Length attribute table
+FJM_XSP,ArcGIS,Sminus,101869.67438978513,B0,0.1380824952,S_Corridor_Overlap.csv
+FJM_XSP,ArcGIS,Splus,102137.55139463575,B0,0.4014060973,S_Corridor_Overlap.csv
+DLJP_YPS,ArcGIS,B0,330071.4016814098,,,S_Corridor_Overlap.csv
+DLJP_YPS,ArcGIS,RX5,706285.608206,B0,113.9796433766,ArcGIS Shape_Length attribute table
+DLJP_YPS,ArcGIS,Sminus,329326.7220617736,B0,-0.2256116755,S_Corridor_Overlap.csv
+DLJP_YPS,ArcGIS,Splus,333529.6092026208,B0,1.0477149803,S_Corridor_Overlap.csv
