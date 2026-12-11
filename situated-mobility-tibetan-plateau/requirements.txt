@@ -1,5 +1,0 @@
-# ArcGIS Pro 3.6.2 (Esri), arcgispro-py3, Python 3.13.7.
-# ArcPy is supplied by ArcGIS Pro; use its existing Python environment.
-# NumPy version used for the graph searches:
-numpy==2.2.0
-# verify_results.py requires only the Python standard library.
