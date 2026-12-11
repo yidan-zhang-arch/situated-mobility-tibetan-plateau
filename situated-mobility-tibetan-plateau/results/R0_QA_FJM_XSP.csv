@@ -1,0 +1,13 @@
+﻿metric,value
+epsg,32648
+cell_size_x_m,101.854998373346
+cell_size_y_m,101.85499837334599
+source_cost,1.4279999732971191
+destination_cost,1.3300000429153442
+valid_cells_in_window,1007170
+nonpositive_finite_cells,0
+route_cells,925
+route_length_m,105758.38169216792
+route_cost,130477.29854230565
+visited_nodes,732562
+near_artificial_boundary,False
